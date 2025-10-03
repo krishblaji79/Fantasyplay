@@ -1,0 +1,35 @@
+{
+  "name": "fantasy-cricket-11-app",
+  "version": "1.0.0",
+  "description": "A fantasy cricket application that allows users to create teams and participate in contests based on the Indian cricket team's schedule.",
+  "main": "src/app.ts",
+  "scripts": {
+    "start": "ts-node src/app.ts",
+    "build": "tsc",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "sqlite3": "^5.0.2",
+    "axios": "^0.21.1",
+    "jsonwebtoken": "^8.5.1",
+    "bcryptjs": "^2.4.3"
+  },
+  "devDependencies": {
+    "typescript": "^4.1.2",
+    "ts-node": "^9.1.1",
+    "jest": "^26.6.3",
+    "@types/jest": "^26.0.24",
+    "@types/express": "^4.17.8",
+    "@types/bcryptjs": "^2.4.2",
+    "@types/jsonwebtoken": "^8.5.0"
+  },
+  "keywords": [
+    "fantasy",
+    "cricket",
+    "sports",
+    "application"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
